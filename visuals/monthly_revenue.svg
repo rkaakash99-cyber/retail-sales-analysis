@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450.0" y="34" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1f2933">Monthly Revenue Trend</text>
+<line x1="110" y1="400" x2="860" y2="400" stroke="#b8c2cc"/>
+<line x1="110" y1="70" x2="110" y2="400" stroke="#b8c2cc"/>
+<rect x="110.00" y="318.33" width="49.67" height="81.67" rx="4" fill="#2F6F73"/>
+<text x="134.83" y="310.33" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$596.37</text>
+<text x="134.83" y="428" text-anchor="end" transform="rotate(-35 134.83,428)" font-family="Arial" font-size="13" fill="#374151">2025-01</text>
+<rect x="173.67" y="285.14" width="49.67" height="114.86" rx="4" fill="#8A5A44"/>
+<text x="198.50" y="277.14" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$838.80</text>
+<text x="198.50" y="428" text-anchor="end" transform="rotate(-35 198.50,428)" font-family="Arial" font-size="13" fill="#374151">2025-02</text>
+<rect x="237.33" y="275.95" width="49.67" height="124.05" rx="4" fill="#4F6D7A"/>
+<text x="262.17" y="267.95" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$905.92</text>
+<text x="262.17" y="428" text-anchor="end" transform="rotate(-35 262.17,428)" font-family="Arial" font-size="13" fill="#374151">2025-03</text>
+<rect x="301.00" y="237.47" width="49.67" height="162.53" rx="4" fill="#7D6B91"/>
+<text x="325.83" y="229.47" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$1,186.87</text>
+<text x="325.83" y="428" text-anchor="end" transform="rotate(-35 325.83,428)" font-family="Arial" font-size="13" fill="#374151">2025-04</text>
+<rect x="364.67" y="316.36" width="49.67" height="83.64" rx="4" fill="#5B8E7D"/>
+<text x="389.50" y="308.36" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$610.78</text>
+<text x="389.50" y="428" text-anchor="end" transform="rotate(-35 389.50,428)" font-family="Arial" font-size="13" fill="#374151">2025-05</text>
+<rect x="428.33" y="217.76" width="49.67" height="182.24" rx="4" fill="#C17C74"/>
+<text x="453.17" y="209.76" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$1,330.83</text>
+<text x="453.17" y="428" text-anchor="end" transform="rotate(-35 453.17,428)" font-family="Arial" font-size="13" fill="#374151">2025-06</text>
+<rect x="492.00" y="292.12" width="49.67" height="107.88" rx="4" fill="#2F6F73"/>
+<text x="516.83" y="284.12" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$787.81</text>
+<text x="516.83" y="428" text-anchor="end" transform="rotate(-35 516.83,428)" font-family="Arial" font-size="13" fill="#374151">2025-07</text>
+<rect x="555.67" y="250.49" width="49.67" height="149.51" rx="4" fill="#8A5A44"/>
+<text x="580.50" y="242.49" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$1,091.84</text>
+<text x="580.50" y="428" text-anchor="end" transform="rotate(-35 580.50,428)" font-family="Arial" font-size="13" fill="#374151">2025-08</text>
+<rect x="619.33" y="237.00" width="49.67" height="163.00" rx="4" fill="#4F6D7A"/>
+<text x="644.17" y="229.00" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$1,190.35</text>
+<text x="644.17" y="428" text-anchor="end" transform="rotate(-35 644.17,428)" font-family="Arial" font-size="13" fill="#374151">2025-09</text>
+<rect x="683.00" y="70.00" width="49.67" height="330.00" rx="4" fill="#7D6B91"/>
+<text x="707.83" y="62.00" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$2,409.87</text>
+<text x="707.83" y="428" text-anchor="end" transform="rotate(-35 707.83,428)" font-family="Arial" font-size="13" fill="#374151">2025-10</text>
+<rect x="746.67" y="256.23" width="49.67" height="143.77" rx="4" fill="#5B8E7D"/>
+<text x="771.50" y="248.23" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$1,049.89</text>
+<text x="771.50" y="428" text-anchor="end" transform="rotate(-35 771.50,428)" font-family="Arial" font-size="13" fill="#374151">2025-11</text>
+<rect x="810.33" y="278.42" width="49.67" height="121.58" rx="4" fill="#C17C74"/>
+<text x="835.17" y="270.42" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$887.87</text>
+<text x="835.17" y="428" text-anchor="end" transform="rotate(-35 835.17,428)" font-family="Arial" font-size="13" fill="#374151">2025-12</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450.0" y="34" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1f2933">Revenue by Product Category</text>
+<line x1="110" y1="400" x2="860" y2="400" stroke="#b8c2cc"/>
+<line x1="110" y1="70" x2="110" y2="400" stroke="#b8c2cc"/>
+<rect x="110.00" y="70.00" width="177.00" height="330.00" rx="4" fill="#2F6F73"/>
+<text x="198.50" y="62.00" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$7,113.48</text>
+<text x="198.50" y="428" text-anchor="end" transform="rotate(-35 198.50,428)" font-family="Arial" font-size="13" fill="#374151">Electronics</text>
+<rect x="301.00" y="245.16" width="177.00" height="154.84" rx="4" fill="#8A5A44"/>
+<text x="389.50" y="237.16" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$3,337.81</text>
+<text x="389.50" y="428" text-anchor="end" transform="rotate(-35 389.50,428)" font-family="Arial" font-size="13" fill="#374151">Furniture</text>
+<rect x="492.00" y="315.26" width="177.00" height="84.74" rx="4" fill="#4F6D7A"/>
+<text x="580.50" y="307.26" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$1,826.61</text>
+<text x="580.50" y="428" text-anchor="end" transform="rotate(-35 580.50,428)" font-family="Arial" font-size="13" fill="#374151">Clothing</text>
+<rect x="683.00" y="371.73" width="177.00" height="28.27" rx="4" fill="#7D6B91"/>
+<text x="771.50" y="363.73" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$609.30</text>
+<text x="771.50" y="428" text-anchor="end" transform="rotate(-35 771.50,428)" font-family="Arial" font-size="13" fill="#374151">Stationery</text>
+</svg>

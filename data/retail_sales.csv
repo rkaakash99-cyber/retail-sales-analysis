@@ -1,0 +1,61 @@
+order_id,order_date,region,customer_segment,product_category,product_name,quantity,unit_price,payment_method
+1001,2025-01-04,North,Consumer,Electronics,Wireless Mouse,3,24.99,Credit Card
+1002,2025-01-06,South,Corporate,Furniture,Office Chair,2,129.50,UPI
+1003,2025-01-09,West,Consumer,Clothing,Denim Jacket,1,59.99,Debit Card
+1004,2025-01-14,East,Home Office,Stationery,Notebook Pack,5,8.49,UPI
+1005,2025-01-22,North,Corporate,Electronics,USB-C Hub,4,39.99,Credit Card
+1006,2025-02-03,South,Consumer,Clothing,Running Shoes,2,74.99,UPI
+1007,2025-02-08,West,Corporate,Furniture,Standing Desk,1,299.00,Credit Card
+1008,2025-02-11,East,Consumer,Stationery,Pen Set,10,3.99,Cash
+1009,2025-02-18,North,Home Office,Electronics,Webcam,2,69.99,Debit Card
+1010,2025-02-27,South,Corporate,Clothing,Formal Shirt,6,34.99,UPI
+1011,2025-03-02,West,Consumer,Electronics,Bluetooth Speaker,2,89.50,Credit Card
+1012,2025-03-07,East,Corporate,Furniture,Bookshelf,2,149.99,Debit Card
+1013,2025-03-11,North,Consumer,Stationery,Planner,4,12.99,UPI
+1014,2025-03-18,South,Home Office,Electronics,Keyboard,3,45.00,Credit Card
+1015,2025-03-24,West,Corporate,Clothing,Blazer,2,119.99,Credit Card
+1016,2025-04-01,East,Consumer,Furniture,Coffee Table,1,189.99,UPI
+1017,2025-04-05,North,Corporate,Electronics,Monitor,3,179.99,Credit Card
+1018,2025-04-10,South,Consumer,Stationery,Desk Organizer,3,18.99,Debit Card
+1019,2025-04-17,West,Home Office,Clothing,T-Shirt Pack,4,24.99,UPI
+1020,2025-04-26,East,Corporate,Electronics,Noise Cancelling Headphones,2,149.99,Credit Card
+1021,2025-05-03,North,Consumer,Furniture,Lamp,2,49.99,Cash
+1022,2025-05-09,South,Corporate,Electronics,Laptop Stand,5,32.99,UPI
+1023,2025-05-15,West,Consumer,Clothing,Sneakers,1,89.99,Debit Card
+1024,2025-05-21,East,Home Office,Stationery,Sticky Notes,12,2.99,UPI
+1025,2025-05-29,North,Corporate,Furniture,Filing Cabinet,2,109.99,Credit Card
+1026,2025-06-04,South,Consumer,Electronics,Tablet,1,399.99,Credit Card
+1027,2025-06-08,West,Corporate,Stationery,Printer Paper,8,6.99,UPI
+1028,2025-06-13,East,Consumer,Clothing,Hoodie,3,44.99,Debit Card
+1029,2025-06-19,North,Home Office,Furniture,Ergonomic Chair,1,219.99,Credit Card
+1030,2025-06-28,South,Corporate,Electronics,Smartwatch,4,129.99,UPI
+1031,2025-07-03,West,Consumer,Stationery,Marker Set,6,7.99,Cash
+1032,2025-07-07,East,Corporate,Clothing,Trousers,3,49.99,Debit Card
+1033,2025-07-16,North,Consumer,Electronics,Power Bank,5,29.99,UPI
+1034,2025-07-20,South,Home Office,Furniture,Desk Lamp,2,39.99,Credit Card
+1035,2025-07-26,West,Corporate,Electronics,External SSD,3,119.99,Credit Card
+1036,2025-08-02,East,Consumer,Clothing,Casual Shirt,4,27.99,UPI
+1037,2025-08-08,North,Corporate,Furniture,Conference Table,1,499.99,Credit Card
+1038,2025-08-14,South,Consumer,Stationery,Journal,5,9.99,Debit Card
+1039,2025-08-19,West,Home Office,Electronics,Ring Light,2,54.99,UPI
+1040,2025-08-27,East,Corporate,Electronics,Router,4,79.99,Credit Card
+1041,2025-09-05,North,Consumer,Clothing,Winter Coat,1,139.99,Credit Card
+1042,2025-09-11,South,Corporate,Furniture,Office Sofa,1,349.99,Debit Card
+1043,2025-09-15,West,Consumer,Electronics,Wireless Earbuds,3,69.99,UPI
+1044,2025-09-21,East,Home Office,Stationery,File Folder,9,4.49,Cash
+1045,2025-09-30,North,Corporate,Electronics,Projector,1,449.99,Credit Card
+1046,2025-10-04,South,Consumer,Furniture,Bean Bag,2,84.99,UPI
+1047,2025-10-12,West,Corporate,Clothing,Polo Shirt,7,29.99,Debit Card
+1048,2025-10-18,East,Consumer,Electronics,Digital Camera,1,549.99,Credit Card
+1049,2025-10-25,North,Home Office,Stationery,Whiteboard,1,79.99,UPI
+1050,2025-10-31,South,Corporate,Electronics,Smartphone,2,699.99,Credit Card
+1051,2025-11-06,West,Consumer,Clothing,Jeans,2,54.99,UPI
+1052,2025-11-13,East,Corporate,Furniture,Executive Chair,2,189.99,Credit Card
+1053,2025-11-19,North,Consumer,Stationery,Calculator,3,19.99,Debit Card
+1054,2025-11-24,South,Home Office,Electronics,Microphone,2,89.99,UPI
+1055,2025-11-29,West,Corporate,Electronics,Graphics Tablet,2,159.99,Credit Card
+1056,2025-12-03,East,Consumer,Clothing,Sweater,3,39.99,Debit Card
+1057,2025-12-08,North,Corporate,Furniture,Storage Rack,3,89.99,Credit Card
+1058,2025-12-14,South,Consumer,Electronics,Gaming Keyboard,2,99.99,UPI
+1059,2025-12-20,West,Home Office,Stationery,Desk Calendar,4,11.99,Cash
+1060,2025-12-28,East,Corporate,Electronics,All-in-One Printer,1,249.99,Credit Card

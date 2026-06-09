@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450.0" y="34" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1f2933">Revenue by Customer Segment</text>
+<line x1="110" y1="400" x2="860" y2="400" stroke="#b8c2cc"/>
+<line x1="110" y1="70" x2="110" y2="400" stroke="#b8c2cc"/>
+<rect x="110.00" y="70.00" width="240.67" height="330.00" rx="4" fill="#2F6F73"/>
+<text x="230.33" y="62.00" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$8,228.32</text>
+<text x="230.33" y="428" text-anchor="end" transform="rotate(-35 230.33,428)" font-family="Arial" font-size="13" fill="#374151">Corporate</text>
+<rect x="364.67" y="261.74" width="240.67" height="138.26" rx="4" fill="#8A5A44"/>
+<text x="485.00" y="253.74" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$3,447.32</text>
+<text x="485.00" y="428" text-anchor="end" transform="rotate(-35 485.00,428)" font-family="Arial" font-size="13" fill="#374151">Consumer</text>
+<rect x="619.33" y="351.41" width="240.67" height="48.59" rx="4" fill="#4F6D7A"/>
+<text x="739.67" y="343.41" text-anchor="middle" font-family="Arial" font-size="13" fill="#1f2933">$1,211.56</text>
+<text x="739.67" y="428" text-anchor="end" transform="rotate(-35 739.67,428)" font-family="Arial" font-size="13" fill="#374151">Home Office</text>
+</svg>
